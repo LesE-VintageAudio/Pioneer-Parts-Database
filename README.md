@@ -128,25 +128,45 @@ The ai-data directory contains automatically generated search indexes derived fr
 The files in ai-data are derived data and should not be edited independently. The master CSV is the authoritative source.
 
 <h2>Browse &amp; Searchable Data Indexes</h2>
+<!-- INDEX_START -->
+<h2>Browse &amp; Searchable Data Indexes</h2>
 <p>Use the links below to browse individual part tables, model indexes, and cross-references directly in your browser:</p>
 
-<h3>Cross-Reference &amp; Lookup</h3>
-<ul>
-  <li><a href="ai-data/part_cross_reference.html">Part Cross-Reference Table</a></li>
-  <li><a href="ai-data/part_lookup.html">Part Lookup Table</a></li>
-</ul>
-
-<h3>Parts Index (Chunks 01–24)</h3>
+<h3>Part Cross-Reference Table</h3>
 <p>
-  <a href="ai-data/parts_01.html">Parts 01</a> |
-  <a href="ai-data/parts_02.html">Parts 02</a> |
-  <a href="ai-data/parts_03.html">Parts 03</a> |
-  <a href="ai-data/parts_04.html">Parts 04</a> |
-  <a href="ai-data/parts_05.html">Parts 05</a> |
-  <a href="ai-data/parts_06.html">Parts 06</a> |
-  <a href="ai-data/parts_07.html">Parts 07</a> |
-  <a href="ai-data/parts_08.html">Parts 08</a> |
-  <a href="ai-data/parts_09.html">Parts 09</a> |
+  <a href="ai-data/part_cross_reference_01.html">Page 1</a> |
+  <a href="ai-data/part_cross_reference_02.html">Page 2</a> |
+  <a href="ai-data/part_cross_reference_03.html">Page 3</a> |
+  <a href="ai-data/part_cross_reference_04.html">Page 4</a> |
+  <a href="ai-data/part_cross_reference_05.html">Page 5</a> |
+  <a href="ai-data/part_cross_reference_06.html">Page 6</a> |
+  <a href="ai-data/part_cross_reference_07.html">Page 7</a> |
+  <a href="ai-data/part_cross_reference_08.html">Page 8</a>
+</p>
+
+<h3>Part Lookup Table</h3>
+<p>
+  <a href="ai-data/part_lookup_01.html">Page 1</a> |
+  <a href="ai-data/part_lookup_02.html">Page 2</a> |
+  <a href="ai-data/part_lookup_03.html">Page 3</a> |
+  <a href="ai-data/part_lookup_04.html">Page 4</a> |
+  <a href="ai-data/part_lookup_05.html">Page 5</a> |
+  <a href="ai-data/part_lookup_06.html">Page 6</a> |
+  <a href="ai-data/part_lookup_07.html">Page 7</a> |
+  <a href="ai-data/part_lookup_08.html">Page 8</a>
+</p>
+
+<h3>Parts Index</h3>
+<p>
+  <a href="ai-data/parts_01.html">Parts 1</a> |
+  <a href="ai-data/parts_02.html">Parts 2</a> |
+  <a href="ai-data/parts_03.html">Parts 3</a> |
+  <a href="ai-data/parts_04.html">Parts 4</a> |
+  <a href="ai-data/parts_05.html">Parts 5</a> |
+  <a href="ai-data/parts_06.html">Parts 6</a> |
+  <a href="ai-data/parts_07.html">Parts 7</a> |
+  <a href="ai-data/parts_08.html">Parts 8</a> |
+  <a href="ai-data/parts_09.html">Parts 9</a> |
   <a href="ai-data/parts_10.html">Parts 10</a> |
   <a href="ai-data/parts_11.html">Parts 11</a> |
   <a href="ai-data/parts_12.html">Parts 12</a> |
@@ -164,20 +184,29 @@ The files in ai-data are derived data and should not be edited independently. Th
   <a href="ai-data/parts_24.html">Parts 24</a>
 </p>
 
-<h3>Models Index (Chunks 01–10)</h3>
+<h3>Models Index</h3>
 <p>
-  <a href="ai-data/models_01.html">Models 01</a> |
-  <a href="ai-data/models_02.html">Models 02</a> |
-  <a href="ai-data/models_03.html">Models 03</a> |
-  <a href="ai-data/models_04.html">Models 04</a> |
-  <a href="ai-data/models_05.html">Models 05</a> |
-  <a href="ai-data/models_06.html">Models 06</a> |
-  <a href="ai-data/models_07.html">Models 07</a> |
-  <a href="ai-data/models_08.html">Models 08</a> |
-  <a href="ai-data/models_09.html">Models 09</a> |
-  <a href="ai-data/models_10.html">Models 10</a>
+  <a href="ai-data/models_01_01.html">Models 1</a> |
+  <a href="ai-data/models_01_02.html">Models 2</a> |
+  <a href="ai-data/models_02_01.html">Models 3</a> |
+  <a href="ai-data/models_02_02.html">Models 4</a> |
+  <a href="ai-data/models_03_01.html">Models 5</a> |
+  <a href="ai-data/models_03_02.html">Models 6</a> |
+  <a href="ai-data/models_04_01.html">Models 7</a> |
+  <a href="ai-data/models_04_02.html">Models 8</a> |
+  <a href="ai-data/models_05_01.html">Models 9</a> |
+  <a href="ai-data/models_05_02.html">Models 10</a> |
+  <a href="ai-data/models_06_01.html">Models 11</a> |
+  <a href="ai-data/models_06_02.html">Models 12</a> |
+  <a href="ai-data/models_07_01.html">Models 13</a> |
+  <a href="ai-data/models_07_02.html">Models 14</a> |
+  <a href="ai-data/models_08_01.html">Models 15</a> |
+  <a href="ai-data/models_08_02.html">Models 16</a> |
+  <a href="ai-data/models_09_01.html">Models 17</a> |
+  <a href="ai-data/models_09_02.html">Models 18</a> |
+  <a href="ai-data/models_10.html">Models 19</a>
 </p>
-
+<!-- INDEX_END -->
 
 <h3>Site Map</h3>
 <p>
